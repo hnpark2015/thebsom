@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="container">
         <HandDrawnDivider />
         <p className="footer__text">
-          © {new Date().getFullYear()} bsom. All sketches reserved.
+          © {new Date().getFullYear()} bsom. All rights reserved.
         </p>
       </div>
     </footer>
