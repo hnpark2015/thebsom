@@ -73,6 +73,13 @@
   border-bottom: 2px solid var(--color-accent);
 }
 
+.disclosure-note {
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  opacity: 0.8;
+  margin-bottom: 0.6rem !important;
+}
+
 .post-detail__content blockquote {
   margin: 1.5rem 0;
   padding-left: 1rem;

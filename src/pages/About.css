@@ -20,3 +20,10 @@
   font-weight: 500;
   border-bottom: 2px solid var(--color-accent);
 }
+
+.about__disclosure {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: var(--color-ink-soft);
+  opacity: 0.85;
+}

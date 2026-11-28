@@ -8,7 +8,7 @@ excerpt: 실수를 두려워하고 조심스러운 완벽주의 성향 아이를
 
 ![](/images/posts/완벽주의아이에게추천하는그림책/2.png)
 
-<!-- 아래 href="#" 자리에 실제 구매(제휴) 링크를 붙여넣어주세요 -->
+<p class="disclosure-note">아래 링크는 제휴 링크로, 구매 시 제가 소정의 수수료를 받을 수 있습니다 (구매자 추가 비용 없음).</p>
 <div class="product-links">
   <a class="product-link" href="https://link.amazon/B0iHstheL" target="_blank" rel="noopener noreferrer sponsored">
     <span class="product-link__badge">BUY</span>
@@ -23,7 +23,7 @@ excerpt: 실수를 두려워하고 조심스러운 완벽주의 성향 아이를
 
 ![](/images/posts/완벽주의아이에게추천하는그림책/5.png)
 
-<!-- 아래 href="#" 자리에 실제 구매(제휴) 링크를 붙여넣어주세요 -->
+<p class="disclosure-note">아래 링크는 제휴 링크로, 구매 시 제가 소정의 수수료를 받을 수 있습니다 (구매자 추가 비용 없음).</p>
 <div class="product-links">
   <a class="product-link" href="https://link.amazon/B0a7tt1Ro" target="_blank" rel="noopener noreferrer sponsored">
     <span class="product-link__badge">BUY</span>
@@ -38,7 +38,7 @@ excerpt: 실수를 두려워하고 조심스러운 완벽주의 성향 아이를
 
 ![](/images/posts/완벽주의아이에게추천하는그림책/8.png)
 
-<!-- 아래 href="#" 자리에 실제 구매(제휴) 링크를 붙여넣어주세요 -->
+<p class="disclosure-note">아래 링크는 제휴 링크로, 구매 시 제가 소정의 수수료를 받을 수 있습니다 (구매자 추가 비용 없음).</p>
 <div class="product-links">
   <a class="product-link" href="https://link.amazon/B00ZwXHGL" target="_blank" rel="noopener noreferrer sponsored">
     <span class="product-link__badge">BUY</span>
