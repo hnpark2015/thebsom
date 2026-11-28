@@ -1,0 +1,37 @@
+.logo {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-ink);
+}
+
+.logo__dot {
+  color: var(--color-accent);
+  -webkit-text-stroke: 1px var(--color-ink);
+}
+
+.logo__the {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 0.4em;
+  color: var(--color-ink-soft);
+  letter-spacing: 0.02em;
+  margin-right: 0.15em;
+  vertical-align: middle;
+}
+
+.logo--sm {
+  font-size: 1.7rem;
+}
+
+.logo--lg {
+  font-size: 3.4rem;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 760px) {
+  .logo--lg {
+    font-size: 5rem;
+  }
+}

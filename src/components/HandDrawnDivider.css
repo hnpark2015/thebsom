@@ -1,0 +1,22 @@
+.hand-divider {
+  width: 100%;
+  height: 20px;
+  display: block;
+  margin: 2rem 0;
+  overflow: visible;
+}
+
+.hand-divider__line {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.hand-divider__line--1 {
+  opacity: 0.85;
+}
+
+.hand-divider__line--2 {
+  opacity: 0.3;
+}

@@ -1,0 +1,11 @@
+.footer {
+  margin-top: 4rem;
+  padding-bottom: 2.5rem;
+}
+
+.footer__text {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+  text-align: center;
+}

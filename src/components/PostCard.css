@@ -1,0 +1,76 @@
+.post-card {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-ink);
+}
+
+.post-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1.5px solid var(--color-ink);
+}
+
+.post-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.post-card:hover .post-card__media img {
+  transform: scale(1.04);
+}
+
+.post-card__body {
+  padding-top: 0.9rem;
+}
+
+.post-card__tag {
+  margin-bottom: 0.5rem;
+}
+
+.post-card__title {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.post-card__excerpt {
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+  margin-bottom: 0.5rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.post-card__date {
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+}
+
+.post-card--featured {
+  grid-column: 1 / -1;
+}
+
+.post-card--featured .post-card__media {
+  aspect-ratio: 16 / 9;
+}
+
+.post-card--featured .post-card__title {
+  font-size: 1.8rem;
+}
+
+@media (min-width: 760px) {
+  .post-card--featured {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .post-card--featured .post-card__media {
+    aspect-ratio: 4 / 3;
+  }
+}

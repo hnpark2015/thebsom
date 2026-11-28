@@ -1,0 +1,150 @@
+.post-detail {
+  max-width: 760px;
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+}
+
+.post-detail__back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+}
+
+.post-detail__back:hover {
+  color: var(--color-ink);
+}
+
+.post-detail__cover {
+  border: 1.5px solid var(--color-ink);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.post-detail__cover img {
+  width: 100%;
+}
+
+.post-detail__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.post-detail__meta time {
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+}
+
+.post-detail__title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.post-detail__content {
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.post-detail__content h2,
+.post-detail__content h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.post-detail__content p {
+  margin-bottom: 1.2rem;
+}
+
+.post-detail__content ul,
+.post-detail__content ol {
+  margin-bottom: 1.2rem;
+  padding-left: 1.4rem;
+}
+
+.post-detail__content img {
+  border: 1.5px solid var(--color-ink);
+  margin: 1.5rem 0;
+}
+
+.post-detail__content a {
+  color: var(--color-ink);
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.post-detail__content blockquote {
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--color-accent);
+  color: var(--color-ink-soft);
+  font-style: italic;
+}
+
+.post-detail__content code {
+  background: #ece9e0;
+  padding: 0.1em 0.4em;
+  font-size: 0.9em;
+}
+
+/* 본문 속 상품 추천 링크 */
+.product-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.product-link {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.2rem;
+  border: 2px solid var(--color-ink);
+  background: var(--color-accent);
+  box-shadow: 5px 5px 0 var(--color-ink);
+  transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.product-link:hover {
+  background: var(--color-ink);
+  color: var(--color-bg);
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 var(--color-accent);
+}
+
+.product-link__badge {
+  font-family: var(--font-hand);
+  font-size: 1.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  padding: 0.15rem 0.5rem;
+  border: 1.5px solid var(--color-ink);
+  background: var(--color-bg);
+}
+
+.product-link:hover .product-link__badge {
+  border-color: var(--color-bg);
+  background: var(--color-ink);
+}
+
+.product-link__name {
+  flex: 1;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.product-link__arrow {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+@media (min-width: 760px) {
+  .post-detail__title {
+    font-size: 2.6rem;
+  }
+}

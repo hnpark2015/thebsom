@@ -1,0 +1,22 @@
+.about {
+  max-width: 680px;
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.about__title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.about p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: var(--color-ink-soft);
+}
+
+.about__link {
+  color: var(--color-ink);
+  font-weight: 500;
+  border-bottom: 2px solid var(--color-accent);
+}

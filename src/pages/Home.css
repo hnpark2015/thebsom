@@ -1,0 +1,38 @@
+.home {
+  padding-bottom: 2rem;
+}
+
+.home__hero {
+  padding: 4.5rem 20px 3rem;
+  text-align: center;
+}
+
+.home__tagline {
+  margin: 1rem auto 0;
+  max-width: 420px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-ink-soft);
+  font-size: 1.15rem;
+}
+
+.home__empty {
+  color: var(--color-ink-soft);
+  padding: 2rem 0;
+}
+
+.home__empty code {
+  background: var(--color-accent);
+  padding: 0.1em 0.4em;
+}
+
+.post-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 900px) {
+  .home__tagline {
+    font-size: 1.3rem;
+  }
+}
